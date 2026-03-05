@@ -1,0 +1,2 @@
+# E-commerce-Inventory-Data-Analysis-using-SQL-Zepto-Case-Study-
+SQL Data Analyst Project | Zepto E-commerce Inventory This project explores a real-world inventory dataset inspired by Zepto. Using PostgreSQL, Cleaned, explored, and analyzed product pricing, discounts, stock availability, and category-level insights. A complete SQL-based portfolio project simulating business analytics in e-commerce.
